@@ -1,11 +1,17 @@
 # GNU File, Shell, and Text utilities
 brew "coreutils"
+# Pack, ship and run any application as a lightweight container
+brew "docker"
+# Isolated development environments using Docker
+brew "docker-compose"
 # Perl lib for reading and writing EXIF metadata
 brew "exiftool"
 # GitHub command-line tool
 brew "gh"
 # C/C++ and Java libraries for Unicode and globalization
 brew "icu4c@78"
+# Render markdown on the CLI
+brew "glow"
 # GNU grep, egrep and fgrep
 brew "grep"
 # Improved top (interactive process viewer)
