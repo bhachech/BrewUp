@@ -70,6 +70,8 @@ cask "swiftdefaultappsprefpane"
 cask "visual-studio-code"
 # Multimedia player
 cask "vlc"
+# GPU-accelerated cross-platform terminal emulator and multiplexer
+cask "wezterm"
 # Collect, organise, cite, and share research sources
 cask "zotero"
 mas "GrandPerspective", id: 1111570163
