@@ -1,3 +1,5 @@
+# Resource monitor. C++ version and continuation of bashtop and bpytop
+brew "btop"
 # GNU File, Shell, and Text utilities
 brew "coreutils"
 # Pack, ship and run any application as a lightweight container
