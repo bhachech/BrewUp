@@ -50,6 +50,8 @@ brew "unison"
 brew "vim"
 # Internet file retriever
 brew "wget"
+# Lookup tool for domain names and other internet resources
+brew "whois"
 # Blazing fast terminal file manager written in Rust, based on async I/O
 brew "yazi"
 # Shell extension to navigate your filesystem faster
