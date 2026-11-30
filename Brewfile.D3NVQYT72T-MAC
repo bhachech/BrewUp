@@ -1,3 +1,4 @@
+tap "turbot/tap"
 # Resource monitor. C++ version and continuation of bashtop and bpytop
 brew "btop"
 # GNU File, Shell, and Text utilities
@@ -8,12 +9,12 @@ brew "docker"
 brew "docker-compose"
 # Perl lib for reading and writing EXIF metadata
 brew "exiftool"
+# User-friendly command-line shell for UNIX-like operating systems
+brew "fish"
 # Command-line fuzzy finder written in Go
 brew "fzf"
 # GitHub command-line tool
 brew "gh"
-# C/C++ and Java libraries for Unicode and globalization
-brew "icu4c@78"
 # Syntax-highlighting pager for git and diff output
 brew "git-delta"
 # Render markdown on the CLI
@@ -22,8 +23,12 @@ brew "glow"
 brew "grep"
 # Improved top (interactive process viewer)
 brew "htop"
+# C/C++ and Java libraries for Unicode and globalization
+brew "icu4c@78"
 # Tools and libraries to manipulate images in select formats
 brew "imagemagick"
+# Command-line interface for SQLite
+brew "sqlite"
 # Note taking and to-do application with synchronization capabilities
 brew "joplin-cli"
 # Mac App Store command-line interface
@@ -60,12 +65,12 @@ brew "zoxide"
 brew "zsh"
 # Additional completion definitions for zsh
 brew "zsh-completions"
+# Steampipe exposes APIs and services as a high-performance relational database, giving you the ability to write SQL-based queries to explore, assess and report on dynamic data.
+brew "turbot/tap/steampipe", trusted: true
 cask "font-noto-mono"
 cask "font-noto-nerd-font"
 cask "font-noto-sans"
 cask "font-noto-serif"
-# Free and open-source image editor
-cask "gimp"
 # Tools to protect your emails and files
 cask "gpg-suite"
 # Note taking and to-do application with synchronisation capabilities
@@ -82,7 +87,9 @@ cask "vlc"
 cask "wezterm"
 # Collect, organise, cite, and share research sources
 cask "zotero"
+mas "FloatMute", id: 6785306993
 mas "GrandPerspective", id: 1111570163
+mas "Microsoft To Do", id: 1274495053
 mas "RMS_sharing", id: 908570259
 mas "The Unarchiver", id: 425424353
 vscode "chrischinchilla.vscode-pandoc"
