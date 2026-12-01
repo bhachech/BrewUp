@@ -68,8 +68,11 @@ brew "zsh-completions"
 # Steampipe exposes APIs and services as a high-performance relational database, giving you the ability to write SQL-based queries to explore, assess and report on dynamic data.
 brew "turbot/tap/steampipe", trusted: true
 cask "font-noto-mono"
+# Noto patched with Nerd Fonts developer icons
 cask "font-noto-nerd-font"
+# Humanist sans serif typeface for Latin, Greek and Cyrillic
 cask "font-noto-sans"
+# Transitional serif typeface for Latin, Greek and Cyrillic
 cask "font-noto-serif"
 # Tools to protect your emails and files
 cask "gpg-suite"
