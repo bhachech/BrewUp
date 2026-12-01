@@ -1,16 +1,8 @@
 tap "turbot/tap"
-# Resource monitor. C++ version and continuation of bashtop and bpytop
-brew "btop"
 # GNU File, Shell, and Text utilities
 brew "coreutils"
-# Pack, ship and run any application as a lightweight container
-brew "docker"
-# Isolated development environments using Docker
-brew "docker-compose"
 # Perl lib for reading and writing EXIF metadata
 brew "exiftool"
-# User-friendly command-line shell for UNIX-like operating systems
-brew "fish"
 # Command-line fuzzy finder written in Go
 brew "fzf"
 # GitHub command-line tool
@@ -29,8 +21,6 @@ brew "icu4c@78"
 brew "imagemagick"
 # Command-line interface for SQLite
 brew "sqlite"
-# Note taking and to-do application with synchronization capabilities
-brew "joplin-cli"
 # Mac App Store command-line interface
 brew "mas"
 # FTP client with an advanced user interface
