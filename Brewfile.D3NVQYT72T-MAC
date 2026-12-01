@@ -15,8 +15,6 @@ brew "glow"
 brew "grep"
 # Improved top (interactive process viewer)
 brew "htop"
-# C/C++ and Java libraries for Unicode and globalization
-brew "icu4c@78"
 # Tools and libraries to manipulate images in select formats
 brew "imagemagick"
 # Command-line interface for SQLite
