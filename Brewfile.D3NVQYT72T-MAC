@@ -11,6 +11,8 @@ brew "gh"
 brew "git-delta"
 # Render markdown on the CLI
 brew "glow"
+# Open source programming language to build simple/reliable/efficient software
+brew "go"
 # GNU grep, egrep and fgrep
 brew "grep"
 # Improved top (interactive process viewer)
