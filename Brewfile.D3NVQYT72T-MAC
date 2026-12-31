@@ -43,6 +43,8 @@ brew "ocrmypdf"
 brew "pandoc"
 # Execute binaries from Python packages in isolated environments
 brew "pipx"
+# Safe, concurrent, practical language
+brew "rust"
 # 7-Zip is a file archiver with a high compression ratio
 brew "sevenzip"
 # Test SSL/TLS enabled services to discover supported cipher suites
@@ -65,6 +67,8 @@ brew "zsh"
 brew "zsh-completions"
 # Steampipe exposes APIs and services as a high-performance relational database, giving you the ability to write SQL-based queries to explore, assess and report on dynamic data.
 brew "turbot/tap/steampipe", trusted: true
+# Microsoft Azure CLI 2.0
+cask "azure-cli"
 cask "font-noto-mono"
 # Noto patched with Nerd Fonts developer icons
 cask "font-noto-nerd-font"
