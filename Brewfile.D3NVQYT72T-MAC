@@ -29,6 +29,8 @@ brew "htop"
 brew "imagemagick"
 # Mac App Store command-line interface
 brew "mas"
+# Nice to use pager for humans
+brew "moor"
 # FTP client with an advanced user interface
 brew "ncftp"
 # Port scanning utility for large networks
